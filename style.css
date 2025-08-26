@@ -1,0 +1,100 @@
+body {
+    background: linear-gradient(130deg, #628E75 0.66%, #1A4855 83.32%);
+    box-shadow: 26px 24px 90px 0 rgba(31, 26, 51, 0.13);
+}
+
+.logo {
+    width: 100px;
+    height: 48.114px;
+    flex-shrink: 0;
+    margin-left: 145px;
+    margin-top: 45px;
+}
+
+.rede-socias {
+    display: flex;
+    gap: 29px;
+    position: absolute; top: 10px; right: 10px;
+    margin-top: 52px;
+    margin-right: 344px;
+}
+
+
+.t1 {
+    width: 445px;
+    color: #F9F9F9;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    margin-top: 75.89px;
+    margin-left: 165px;
+    
+}
+
+.t2 {
+    width: 445px;
+    color: #F9F9F9;
+font-family: Poppins;
+font-size: 68px;
+font-style: normal;
+font-weight: 900;
+line-height: 109%; 
+margin-left: 165px;
+margin-top: -14px;
+}
+
+.t3 {
+    width: 445px;
+    color: #F9F9F9;
+font-family: Poppins;
+font-size: 16px;
+font-style: normal;
+font-weight: 400;
+line-height: 180%; 
+margin-left: 165px;
+margin-top: -25px;
+}
+
+.fantasmas {
+    margin-left: 775px;
+    margin-top: -400px;
+}
+
+button{
+    font-family: 'Poppins';
+    width: 225px;
+    height: 45px;
+    font-size: 18px;
+    transform: skewX(-20deg);
+    margin-top: -60px;
+    }
+    
+    .play{
+        background-color: #658E76;
+        color: white;
+        margin-left: 197px;
+       
+    }
+    
+    .trailer{
+        border-radius: 1px;
+        background-color: transparent;
+        color: white;
+        
+    }
+
+    @media (max-width:760px){
+        body{
+            background-color: aqua;
+        }
+        .article-header{
+            font-size: 1.8em;
+        }
+        header, .articles{
+            padding: 40px;
+        }
+    }
